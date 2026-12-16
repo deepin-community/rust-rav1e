@@ -1,0 +1,42 @@
+From: Tianyu Chen <sweetyfish@deepin.org>
+Date: Wed, 16 Dec 2026 18:05:00 +0800
+Subject: Update dependencies
+
+---
+ Cargo.toml | 12 ++++++------
+ 1 file changed, 6 insertions(+), 6 deletions(-)
+
+diff --git a/Cargo.toml b/Cargo.toml
+index 41bfad2..7dd41f1 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -85,3 +85,3 @@ version = "0.2.0"
+ [dependencies.bitstream-io]
+-version = "1"
++version = "2"
+ 
+@@ -118,3 +118,3 @@ version = "0.6"
+ [dependencies.itertools]
+-version = "0.10"
++version = "0.13"
+ 
+@@ -166,3 +166,3 @@ features = ["derive"]
+ [dependencies.serde-big-array]
+-version = "0.4.1"
++version = "0.5.1"
+ optional = true
+@@ -176,3 +176,3 @@ version = "0.1"
+ [dependencies.toml]
+-version = "0.5"
++version = "0.8"
+ optional = true
+@@ -187,3 +187,3 @@ version = "0.8"
+ [dev-dependencies.assert_cmd]
+-version = "=2.0.8"
++version = "2"
+ 
+@@ -263,3 +263,3 @@ signal_support = ["signal-hook"]
+ [target."cfg(any(decode_test, decode_test_dav1d))".dependencies.system-deps]
+-version = "6"
++version = "7"
+ 
